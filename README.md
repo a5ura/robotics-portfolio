@@ -74,6 +74,7 @@ This website is also my **Personal Portfolio Page** project for CMPS 510, _Princ
 
 The assignment focuses on planning, building, testing, and publishing a small working application. The supporting materials include:
 
+- [Final project report (PDF)](docs/CMPS510_Portfolio_Final_Report.pdf) — Final submission, November 28, 2026.
 - [Short project report (PDF)](docs/CMPS510_Portfolio_Short_Report.pdf) — Five user stories, acceptance criteria, and a layout diagram.
 - [Requirements](docs/REQUIREMENTS.md) and [architecture notes](docs/ARCHITECTURE.md).
 - [November 15 checkpoint summary](docs/CHECKPOINT_SUMMARY.md).
