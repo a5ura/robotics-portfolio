@@ -82,10 +82,11 @@
       "status": "passed",
       "reviewer": "Codex screenshot inspection",
       "checks": [
-        "Full desktop page and mobile section close-ups reviewed",
+        "Original full-page desktop PNG reviewed",
+        "Original full-page mobile PNG reviewed in consecutive crops",
         "Actual photograph visible",
         "No observed clipping or horizontal overflow",
-        "Sections and complete footer visible"
+        "All sections and complete footer visible"
       ]
     }
   },
@@ -103,11 +104,32 @@
       "commit": "4d4e4ac336918f2503768fcffe29ca43f9fdad38",
       "conclusion": "success"
     },
-    "documentationPublication": "Final screenshot/documentation workflow will be recorded after push and completion."
+    "documentationPublication": {
+      "commit": "4a1d586cc6d100cfb95f09bdefca9b9ab8dd6bda",
+      "workflowRun": "https://github.com/a5ura/robotics-portfolio/actions/runs/46200836173",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test",
+          "conclusion": "success"
+        },
+        {
+          "name": "deploy",
+          "conclusion": "success"
+        }
+      ],
+      "unitPassed": 22,
+      "unitFailed": 0,
+      "browserPassed": 13,
+      "browserFailed": 0,
+      "verifiedRunUpdatedAtUTC": "2026-11-28T23:18:44Z"
+    }
   },
   "video": {
     "readyForRecording": true,
     "generationStarted": false
   },
-  "outstandingWebsiteTasks": []
+  "outstandingWebsiteTasks": [],
+  "publicationEvidence": "publication-2026-11-28.json"
 }

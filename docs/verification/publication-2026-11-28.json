@@ -1,0 +1,60 @@
+{
+  "verifiedAtUTC": "2026-11-28T23:18:44.851Z",
+  "recordedDateEastern": "2026-11-28",
+  "repositoryHTTP": 200,
+  "liveHTTP": 200,
+  "readmeDesktopImageDecoded": {
+    "width": 1920,
+    "height": 4240,
+    "src": "https://github.com/a5ura/robotics-portfolio/raw/main/docs/screenshots/portfolio-desktop.png"
+  },
+  "readmeMobileLink": "/a5ura/robotics-portfolio/blob/main/docs/screenshots/portfolio-mobile.png",
+  "images": [
+    {
+      "path": "docs/screenshots/portfolio-desktop.png",
+      "url": "https://raw.githubusercontent.com/a5ura/robotics-portfolio/main/docs/screenshots/portfolio-desktop.png",
+      "httpStatus": 200,
+      "width": 1920,
+      "height": 4240,
+      "sha256": "2e2bc752d89784b71a7edc9a0779ecf709a1c317a22e5637cade23f73d3d9b9e",
+      "matchesReviewedLocalCapture": true
+    },
+    {
+      "path": "docs/screenshots/portfolio-mobile.png",
+      "url": "https://raw.githubusercontent.com/a5ura/robotics-portfolio/main/docs/screenshots/portfolio-mobile.png",
+      "httpStatus": 200,
+      "width": 390,
+      "height": 6971,
+      "sha256": "65d04e7ec4366932c3ac37ed48827d05b8dcc79146b753fad058b0a360dacc84",
+      "matchesReviewedLocalCapture": true
+    }
+  ],
+  "application": [
+    {
+      "path": "index.html",
+      "httpStatus": 200,
+      "matchesProtectedLocalSource": true
+    },
+    {
+      "path": "styles.css",
+      "httpStatus": 200,
+      "matchesProtectedLocalSource": true
+    },
+    {
+      "path": "script.js",
+      "httpStatus": 200,
+      "matchesProtectedLocalSource": true
+    },
+    {
+      "path": "utils.js",
+      "httpStatus": 200,
+      "matchesProtectedLocalSource": true
+    },
+    {
+      "path": "assets/photo.jfif",
+      "httpStatus": 200,
+      "matchesProtectedLocalSource": true
+    }
+  ],
+  "portraitVisible": true
+}

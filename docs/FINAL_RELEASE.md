@@ -39,7 +39,11 @@ All six results were supplied by the student and recorded November 28, 2026: **p
 
 ## CI/CD and publication
 
-The [application/photo workflow](https://github.com/a5ura/robotics-portfolio/actions/runs/46194400148) completed successfully for application commit `4d4e4ac336918f2503768fcffe29ca43f9fdad38`. Final screenshot/documentation changes use the same existing **Test and deploy portfolio** workflow on `main`. Their publication evidence will be recorded here after the push and verified workflow completion; [Actions history](https://github.com/a5ura/robotics-portfolio/actions) lists the actual runs.
+The [application/photo workflow](https://github.com/a5ura/robotics-portfolio/actions/runs/46194400148) completed successfully for application commit `4d4e4ac336918f2503768fcffe29ca43f9fdad38`.
+
+Final screenshot/documentation snapshot commit `4a1d586cc6d100cfb95f09bdefca9b9ab8dd6bda` was pushed to `main`. Its [test-and-deploy run](https://github.com/a5ura/robotics-portfolio/actions/runs/46200836173) completed successfully: both jobs passed, including **22 unit tests and 13 built-output Chromium checks, zero failures**, plus validation/build. The established workflow was not modified.
+
+Post-publication Playwright verification confirmed HTTP 200 for the live site and GitHub repository, successful portrait display, and unchanged deployed application files. The rendered GitHub README decoded the desktop image at 1920 × 4240; its mobile link resolves to the updated image. Both screenshot URLs returned HTTP 200 and bytes matching the visually reviewed local captures. See [publication evidence](verification/publication-2026-11-28.json) and [final verification](verification/final-verification-2026-11-28.json). The publication evidence is recorded in a follow-up documentation commit; [Actions history](https://github.com/a5ura/robotics-portfolio/actions) lists each actual run.
 
 ## Preserved academic and historical records
 
