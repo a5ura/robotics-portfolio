@@ -8,13 +8,13 @@ Give recruiters and engineering collaborators a credible overview of Gowtham Kan
 
 ## Scope and exclusions
 
-One responsive static page, three work/experience cards, profile placeholder, education, skills, professional links, demo contact form, and persisted theme preference. No message delivery/storage, backend application, database, accounts, telemetry, confidential work details, or invented achievements. The local HTTP server is a development tool only.
+One responsive static page, three work/experience cards, profile photograph, education, skills, professional links, demo contact form, and persisted theme preference. No message delivery/storage, backend application, database, accounts, telemetry, confidential work details, or invented achievements. The local HTTP server is a development tool only.
 
 ## Requirements, acceptance, and traceability
 
 | ID | Requirement / acceptance criterion | Verification |
 | --- | --- | --- |
-| FR-01 | Hero and About present the supplied identity, education and labeled temporary portrait. | Browser: mandatory sections; manual content review |
+| FR-01 | Hero and About present the supplied identity, education and profile photograph. | Browser: mandatory sections; manual content review |
 | FR-02 | Exactly three work cards distinguish software from experience. Only MaintainAI has a repository link. | Browser: mandatory sections; content review |
 | FR-03 | Navigation reaches About, Work, Skills and Contact; footer has professional links. | Browser: all main navigation; link review |
 | FR-04 | Form requires trimmed name, email and message; rejects malformed email and excessive lengths. | Unit: email, required fields, valid input, bounds; browser: empty / invalid form |
@@ -28,4 +28,4 @@ One responsive static page, three work/experience cards, profile placeholder, ed
 
 ## Submission constraints
 
-November 15 checkpoint; final submission November 28, 2026 at 11:59 PM Eastern. A real photograph must replace the labeled temporary image before final submission. AI assistance must be disclosed. Optional video is outside V1.
+November 15 checkpoint; final submission November 28, 2026 at 11:59 PM Eastern. A real photograph is required; the supplied image was integrated on November 28, pending deployment verification. AI assistance must be disclosed. Optional video is outside V1.
