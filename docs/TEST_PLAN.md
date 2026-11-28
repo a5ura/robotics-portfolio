@@ -32,7 +32,8 @@ Initial local browser attempts were blocked by Windows sandbox networking. The a
 - [x] Verify temporary image and form demonstration disclosures are visible.
 - [ ] Student review on a physical phone and a second browser (Safari/Firefox not covered).
 - [ ] Student screen-reader review; automated scans do not prove full WCAG conformance.
-- [ ] Replace portrait and update alt/caption text before final submission.
+- [x] Replace portrait and update alt/caption text (November 28 source update).
+- [ ] Verify the new portrait on the deployed site.
 - [ ] Recheck real inbox workflow using the direct email link in the student's mail application.
 
 Public deployment verification: the site returned HTTP 200 with the expected application, and all **13 deployed Chrome checks passed, 0 failed** on November 10, 2026. The final CI application run also passed 22 unit tests and 13 Chromium checks against `dist/`. Evidence and workflow links are recorded in the [checkpoint summary](CHECKPOINT_SUMMARY.md); these are distinct from the local execution above.
