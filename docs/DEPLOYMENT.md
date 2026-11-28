@@ -2,7 +2,11 @@
 
 All source development and tests run locally on Windows. GitHub is used for version control, CI/CD and public static hosting only.
 
-## Verified deployment - November 10, 2026
+## Final verification - November 28, 2026
+
+The live portfolio, actual profile photograph, and current source were verified again for the final documentation update. Fresh README screenshots were captured from the deployed site with Playwright at desktop viewport 1920 × 1080 and mobile viewport 390 × 844. See [FINAL_RELEASE.md](FINAL_RELEASE.md) and the [dated verification record](verification/final-verification-2026-11-28.json) for current results and workflow evidence. All application, test, workflow, and dependency files remain unchanged in this update.
+
+## Historical deployment - November 10, 2026
 
 [Public repository](https://github.com/a5ura/robotics-portfolio) · [Live portfolio](https://a5ura.github.io/robotics-portfolio/) · [Successful Actions run](https://github.com/a5ura/robotics-portfolio/actions/runs/42868833952).
 

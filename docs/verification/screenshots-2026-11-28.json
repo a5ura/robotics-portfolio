@@ -1,0 +1,87 @@
+{
+  "recordedDateEastern": "2026-11-28",
+  "capturedAtUTC": "2026-11-28T23:10:49.335Z",
+  "browser": "Chrome 158.0.8127.88",
+  "captures": [
+    {
+      "path": "docs/screenshots/portfolio-desktop.png",
+      "source": "https://a5ura.github.io/robotics-portfolio/",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "image": {
+        "width": 1920,
+        "height": 4240
+      },
+      "fullPage": true,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "sha256": "2e2bc752d89784b71a7edc9a0779ecf709a1c317a22e5637cade23f73d3d9b9e",
+      "portrait": {
+        "src": "https://a5ura.github.io/robotics-portfolio/assets/photo.jfif",
+        "width": 400,
+        "height": 400,
+        "alt": "Portrait of Gowtham Kanneganti"
+      },
+      "horizontalOverflow": false,
+      "runtimeErrors": []
+    },
+    {
+      "path": "docs/screenshots/portfolio-mobile.png",
+      "source": "https://a5ura.github.io/robotics-portfolio/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "image": {
+        "width": 390,
+        "height": 6971
+      },
+      "fullPage": true,
+      "deviceScaleFactor": 1,
+      "colorScheme": "light",
+      "sha256": "65d04e7ec4366932c3ac37ed48827d05b8dcc79146b753fad058b0a360dacc84",
+      "portrait": {
+        "src": "https://a5ura.github.io/robotics-portfolio/assets/photo.jfif",
+        "width": 400,
+        "height": 400,
+        "alt": "Portrait of Gowtham Kanneganti"
+      },
+      "horizontalOverflow": false,
+      "runtimeErrors": []
+    }
+  ],
+  "source": [
+    {
+      "path": "index.html",
+      "httpStatus": 200,
+      "matchesLocal": true,
+      "sha256": "cbabd84400726cefa2bdfde55c075a472eee626bb44ae86861f8555166241278"
+    },
+    {
+      "path": "styles.css",
+      "httpStatus": 200,
+      "matchesLocal": true,
+      "sha256": "15e2b2041dbefef02e7eee248f6f375379d9dbd00cbddeb0879a2545ffd954ab"
+    },
+    {
+      "path": "script.js",
+      "httpStatus": 200,
+      "matchesLocal": true,
+      "sha256": "243f1051e33bbbe8cc0f4684533e8b0a34ebc133175ac5022c24c1463c8f2290"
+    },
+    {
+      "path": "utils.js",
+      "httpStatus": 200,
+      "matchesLocal": true,
+      "sha256": "92bf9553eb960bb02b054283d48be217713dffb85884ce5cd3835ee7fbb58527"
+    },
+    {
+      "path": "assets/photo.jfif",
+      "httpStatus": 200,
+      "matchesLocal": true,
+      "sha256": "6e947c7a46916916f71b8fa7d2ee7c2d957ac148b7202800718f103fb9f5e562"
+    }
+  ]
+}

@@ -8,6 +8,8 @@ I work at the intersection of robotics deployment, industrial automation, system
 
 [View the mobile layout](docs/screenshots/portfolio-mobile.png)
 
+Fresh full-page captures of the deployed site, November 28, 2026: desktop viewport **1920 × 1080** and mobile viewport **390 × 844**, both showing the actual profile photograph. Full-page image heights extend beyond the viewport to include the complete website.
+
 ## Featured work
 
 **[MaintainAI](https://github.com/a5ura/MaintainAI)** — An AI-assisted equipment maintenance and troubleshooting project. It brings together issue tracking, maintenance history, retrieval of similar incidents, and guided investigation of equipment problems.
@@ -57,7 +59,9 @@ npx playwright install chromium
 npm run test:browser
 ```
 
-The November 10 checkpoint records **22 passing unit tests and 13 passing browser checks**, including deployment verification. Those results and known testing limits are documented in the [test plan](docs/TEST_PLAN.md), [checkpoint summary](docs/CHECKPOINT_SUMMARY.md), and [GitHub Actions history](https://github.com/a5ura/robotics-portfolio/actions).
+The November 28 final verification passed **22 unit tests, 13 local browser checks, and 13 deployed-site browser checks**, with zero failures. JavaScript/HTML validation, static asset checks, and the build passed. See the [test plan](docs/TEST_PLAN.md), [final release record](docs/FINAL_RELEASE.md), and [GitHub Actions history](https://github.com/a5ura/robotics-portfolio/actions).
+
+**Student-confirmed manual verification, recorded November 28:** physical smartphone testing, Safari, Firefox, external links, manual screen-reader verification, and the actual profile photograph all passed. These are the student's reported hands-on results, separate from the Codex-executed Chrome automation. Browser/device versions and assistive-technology details were not supplied.
 
 ## Project files
 
@@ -76,6 +80,7 @@ The assignment focuses on planning, building, testing, and publishing a small wo
 
 - [Final project report (PDF)](docs/CMPS510_Portfolio_Final_Report.pdf) — Final submission, November 28, 2026.
 - [Short project report (PDF)](docs/CMPS510_Portfolio_Short_Report.pdf) — Five user stories, acceptance criteria, and a layout diagram.
+- [Final release and verification record](docs/FINAL_RELEASE.md).
 - [Requirements](docs/REQUIREMENTS.md) and [architecture notes](docs/ARCHITECTURE.md).
 - [November 15 checkpoint summary](docs/CHECKPOINT_SUMMARY.md).
 - [Week 10–11 status update](docs/WEEK_10_11_STATUS_UPDATE.md).
@@ -90,10 +95,9 @@ I personally reviewed portions of the source code and tested the deployed websit
 
 A detailed explanation of my contributions, development workflow, tools, and verification process is available in the [Development Process](docs/DEVELOPMENT_PROCESS.md).
 
-## Still to do
+## Post-submission maintenance (optional)
 
-- Verify the newly added profile photograph on the deployed site.
-- Review the site on a physical phone and in another browser.
-- Expand the project case studies with more detailed, non-confidential examples.
+- Expand engineering case studies with additional non-confidential examples.
+- Repeat browser, accessibility, external-link, and dependency checks when content or tooling changes.
 
-The site is a first version and will continue to evolve beyond the course checkpoint.
+The final website and documentation are ready for video recording after the recorded verification. Video generation has not been started. The dated checkpoint documents remain historical records, and both academic PDFs are preserved unchanged.

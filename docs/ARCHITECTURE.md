@@ -18,7 +18,7 @@ HTML owns content and semantic landmarks; CSS owns layout, responsive rules, the
 
 ## Layout sketch
 
-The design wireframe is embedded in the short PDF and exported as [layout-wireframe.png](layout-wireframe.png). Desktop progression: header → two-column hero → focus strip → About with portrait and education → three work cards → four skill categories → contact links and demonstration form → footer. Mobile stacks the same content; navigation stays visible. The focus strip is a visual continuation of the hero.
+The original design wireframe is preserved in the short PDF and exported as [layout-wireframe.png](layout-wireframe.png). Current desktop progression: header → two-column hero → focus strip → About with the actual profile photograph and education → three work cards → four skill categories → contact links and demonstration form → secondary Development Resources section → footer. Mobile stacks the same content; navigation stays visible. The focus strip is a visual continuation of the hero. The historical short report and final report are preserved unchanged.
 
 ## Content provenance
 
