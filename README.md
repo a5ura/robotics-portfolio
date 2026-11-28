@@ -91,7 +91,7 @@ A detailed explanation of my contributions, development workflow, tools, and ver
 
 ## Still to do
 
-- Replace the temporary portrait with a real profile photograph.
+- Verify the newly added profile photograph on the deployed site.
 - Review the site on a physical phone and in another browser.
 - Expand the project case studies with more detailed, non-confidential examples.
 
