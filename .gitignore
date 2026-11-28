@@ -6,5 +6,5 @@ test-results/
 .env
 .env.*
 *.log
-# Original supplied brief remains local.
+# Local project brief.
 \# CMPS 510*.txt

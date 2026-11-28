@@ -1,35 +1,35 @@
 # November 15 checkpoint summary
 
-**Project:** Personal Portfolio Page (Project 7) - Robotics Engineering Portfolio V1
+**Project:** Personal Portfolio Page (Project 7) — Robotics Engineering Portfolio V1
+
 **Student:** Gowtham Kanneganti
+
 **Prepared:** November 10, 2026, Eastern
+
+This checkpoint describes the November 10 implementation. See the [final release](FINAL_RELEASE.md) for the completed project.
 
 ## Implementation
 
-Implemented locally in `C:\Users\gowth\Documents\robotics-portfolio`. Semantic single-page HTML/CSS/JavaScript, responsive mobile layout, About/education, clearly labeled temporary portrait, three work cards, grouped skills, professional links, demonstration contact form, light/dark toggle and saved preference. Contact form validates required values and email, displays thanks, and sends/stores nothing.
+A locally developed HTML/CSS/JavaScript portfolio with responsive layouts, About and education, a labeled temporary portrait, three work cards, grouped skills, professional links, a demonstration contact form, and light/dark themes. The form validates required values and email, displays thanks, and sends or stores no messages.
 
-## Executed verification
+## Verification
 
-- Node unit tests: **22 passed, 0 failed**.
-- Final local Chrome suite: **13 passed, 0 failed**.
-- HTML, JavaScript syntax, local assets, unique IDs, fragment targets and static build: passed.
-- axe scans: no violations detected in light or dark theme under the configured WCAG A/AA rules.
-- Mobile overflow checked at 320, 375, 390 and 768px. Desktop/mobile screenshots reviewed.
-- Academic report: two pages, exactly five core user stories, acceptance criteria, matching wireframe; rendered for visual review.
-- Dependency installation after validator update: npm reported zero vulnerabilities.
+- Unit tests: **22 passed, 0 failed**.
+- Local Chrome suite: **13 passed, 0 failed**.
+- JavaScript/HTML validation, assets, unique IDs, fragment targets, and build: passed.
+- Axe: zero detected violations under the configured rules in both themes.
+- Responsive overflow: passed at 320, 375, 390, and 768px; screenshots reviewed.
+- Short report: two pages, five user stories, acceptance criteria, and matching wireframe; rendered and reviewed.
+- Dependency installation after the validator update: npm reported zero vulnerabilities.
 
 ## Repository and deployment
 
-Public repository: [a5ura/robotics-portfolio](https://github.com/a5ura/robotics-portfolio).
+[Repository](https://github.com/a5ura/robotics-portfolio) · [Live site](https://a5ura.github.io/robotics-portfolio/)
 
-Live site: [https://a5ura.github.io/robotics-portfolio/](https://a5ura.github.io/robotics-portfolio/).
+The live site returned HTTP 200 on November 10, with **13 deployed Chrome checks passed, 0 failed**. [Run 42868833952](https://github.com/a5ura/robotics-portfolio/actions/runs/42868833952) passed both jobs for commit `dd9099f65e51080a7aa0dd39d5d904c0d3db08d2`, including 22 unit cases and 13 built-site browser checks. An earlier Chromium installation failure was resolved by pinning Ubuntu 24.04. See the [deployed results](verification/deployed-chrome-2026-11-10.json).
 
-**Deployment verified November 10, 2026.** The public URL returned HTTP 200 with the expected portfolio. The complete Chrome suite then ran against that public URL: **13 passed, 0 failed**, including both axe scans, form behavior, persisted theme and mobile layout checks. Public site evidence: [deployed browser results](verification/deployed-chrome-2026-11-10.json).
+## Open items at the checkpoint
 
-[GitHub Actions run 42868833952](https://github.com/a5ura/robotics-portfolio/actions/runs/42868833952) completed successfully for application commit `dd9099f65e51080a7aa0dd39d5d904c0d3db08d2`. Both test and deploy jobs passed; CI ran the 22 unit cases, static validation/build, and all 13 Chromium checks against `dist/`. The first run's unsupported Ubuntu browser-installation failure was resolved by pinning Ubuntu 24.04. The repository was created empty after inspection and pushed from the local Windows workspace; no unrelated remote history was overwritten.
+Replace the temporary portrait, review the profile and report, and test on a physical phone and another browser. The photograph and device/browser checks were completed by the November 28 release. Final deadline: November 28, 2026, at 11:59 PM Eastern.
 
-## Remaining work and limitations
-
-The real photograph is outstanding and must replace the temporary portrait before final submission. The student should review profile content, report, supplied education and skill descriptions; check a physical phone and second browser; optionally record a 1-3 minute demonstration. No email has been sent to the professor. Before emailing, review the delayed status update, verify linked deliverables, and attach the short PDF. November 28 final deadline: 11:59 PM Eastern.
-
-The contact form is intentionally a non-delivery demonstration. Automated checks cannot establish complete accessibility, all browser compatibility, or real email-client behavior. No public source code is claimed for the two experience cards. No earlier academic progress or engineering metrics are fabricated.
+The form is a demonstration. Automated checks cover selected accessibility and browser behavior; the experience cards summarize professional work rather than public repositories.

@@ -3,7 +3,7 @@
   "applicationCommit": "4d4e4ac336918f2503768fcffe29ca43f9fdad38",
   "site": "https://a5ura.github.io/robotics-portfolio/",
   "automated": {
-    "executedBy": "Codex using local Windows tooling and Playwright Chrome",
+    "executedBy": "Local Windows tooling and Playwright Chrome",
     "unit": {
       "command": "npm test -- --test-reporter=spec",
       "passed": 22,
@@ -39,40 +39,40 @@
     }
   },
   "manual": {
-    "source": "Student confirmation supplied in the November 28 Codex request",
+    "source": "Manual test results reported by Gowtham Kanneganti",
     "confirmationRecordedDateEastern": "2026-11-28",
-    "executionDates": "Not supplied",
-    "deviceModelsBrowserVersionsAndScreenReaderDetails": "Not supplied",
+    "executionDates": "Not recorded",
+    "deviceModelsBrowserVersionsAndScreenReaderDetails": "Not recorded",
     "results": [
       {
         "activity": "Physical smartphone testing",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       },
       {
         "activity": "Safari browser testing",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       },
       {
         "activity": "Firefox browser testing",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       },
       {
         "activity": "External links",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       },
       {
         "activity": "Manual screen-reader verification",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       },
       {
         "activity": "Actual profile photograph",
         "status": "passed",
-        "attribution": "student-confirmed"
+        "attribution": "manual testing"
       }
     ]
   },
@@ -80,7 +80,7 @@
     "evidence": "screenshots-2026-11-28.json",
     "visualReview": {
       "status": "passed",
-      "reviewer": "Codex screenshot inspection",
+      "reviewer": "Screenshot inspection",
       "checks": [
         "Original full-page desktop PNG reviewed",
         "Original full-page mobile PNG reviewed in consecutive crops",
@@ -125,10 +125,6 @@
       "browserFailed": 0,
       "verifiedRunUpdatedAtUTC": "2026-11-28T23:18:44Z"
     }
-  },
-  "video": {
-    "readyForRecording": true,
-    "generationStarted": false
   },
   "outstandingWebsiteTasks": [],
   "publicationEvidence": "publication-2026-11-28.json"

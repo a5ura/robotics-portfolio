@@ -1,26 +1,28 @@
 # CMPS 510 — Week 11 CI/CD Workflow Lab
 
-**Student:** Gowtham Kanneganti  
-**Institution:** Bay Atlantic University  
-**Course:** CMPS 510 — Principles and Concepts of Software Engineering  
-**Project:** Personal Portfolio Page (Project 7) / Robotics Engineering Portfolio  
+**Student:** Gowtham Kanneganti, Bay Atlantic University
+
+**Course:** CMPS 510 — Principles and Concepts of Software Engineering
+
+**Project:** Personal Portfolio Page (Project 7) / Robotics Engineering Portfolio
+
 **Evidence date:** November 10, 2026
 
-This folder contains the revised Week 11 submission based on this repository's **actual** CI/CD pipeline, rather than the earlier illustrative equipment-maintenance project.
+This lab examines the portfolio's CI/CD pipeline, a hosted runner failure and recovery, and an isolated broken-test exercise.
 
-## Downloadable submission files
-- [Lab report](LAB_REPORT.md) — complete text version of the revised PDF report, readable/downloadable from GitHub
-- [Submission evidence summary](SUBMISSION_EVIDENCE.txt) — paste into the course's Submission Evidence field
-- [Monitoring plan](MONITORING_PLAN.md) — deployment assumptions and proposed feedback signals
-- [Execution evidence](EXECUTION_EVIDENCE.md) — documented GitHub runs and local broken-test demonstration
+## Submission documents
 
-## Original implementation and supporting artifacts
-- [CI workflow](../../../.github/workflows/pages.yml) (root-relative path: [workflow](https://github.com/a5ura/robotics-portfolio/blob/main/.github/workflows/pages.yml))
-- [Unit tests](https://github.com/a5ura/robotics-portfolio/blob/main/tests/utils.test.mjs)
-- [Test plan](https://github.com/a5ura/robotics-portfolio/blob/main/docs/TEST_PLAN.md)
-- [Deployment notes](https://github.com/a5ura/robotics-portfolio/blob/main/docs/DEPLOYMENT.md)
-- [Hosted Actions history](https://github.com/a5ura/robotics-portfolio/actions)
+- [Lab report](LAB_REPORT.md) — CI/CD stages, results, and reflection.
+- [Submission evidence](SUBMISSION_EVIDENCE.txt) — Summary for the course submission.
+- [Monitoring plan](MONITORING_PLAN.md) — Proposed maintenance checks and infrastructure assumptions.
+- [Execution evidence](EXECUTION_EVIDENCE.md) — Workflow runs and the local failure/repair results.
 
-**Evidence qualification:** A deliberately incorrect unit-test assertion was exercised and repaired in an isolated local copy (22 passing → 21 passing/1 failing → 22 passing). The actual hosted CI failure was due to Playwright/Ubuntu incompatibility, not a deliberately broken test. No intentional failing test was committed to GitHub.
+## Project artifacts
 
-**Scope:** These are submission documents only. The website application and CI configuration have not been changed by adding this folder.
+- [Workflow](../../../.github/workflows/pages.yml).
+- [Unit tests](../../../tests/utils.test.mjs).
+- [Test plan](../../../docs/TEST_PLAN.md).
+- [Deployment notes](../../../docs/DEPLOYMENT.md).
+- [Actions history](https://github.com/a5ura/robotics-portfolio/actions).
+
+The local exercise produced **22 passes → 21 passes/1 failure → 22 passes**. The hosted failure was a Playwright/Ubuntu compatibility issue. The intentional assertion change remained in the isolated copy.

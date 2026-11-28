@@ -1,6 +1,6 @@
 # Architecture and design
 
-## Small static application
+## Static application
 
 ```text
 GitHub Pages → index.html → styles.css + assets/
@@ -8,22 +8,24 @@ GitHub Pages → index.html → styles.css + assets/
                                            ↑
                                   Node unit tests
 Browser → localStorage (theme only)
-Browser → direct professional links / user's mail application
-Demo form → local validation → feedback (no network or persistence)
+Browser → professional links / mail application
+Demo form → validation → local feedback
 ```
 
-HTML owns content and semantic landmarks; CSS owns layout, responsive rules, theme tokens, and reduced-motion handling. `utils.js` exposes pure validation/theme functions. `script.js` binds those functions to the DOM, catches unavailable storage, and updates accessible feedback. Separating validation from event handlers applies the single-responsibility principle without claiming all SOLID principles.
+HTML defines content and semantic structure. CSS controls responsive layouts, themes, and reduced motion. `utils.js` contains pure validation/theme functions; `script.js` connects them to browser events and feedback. This separation keeps validation independently testable and gives each module a focused responsibility.
 
-`tools/serve.mjs` is a loopback-only development server. `tools/build.mjs` copies an explicit allowlist into `dist/`; dependencies, tests, source brief, docs, and Git metadata are excluded from the hosted application. All URLs for application assets are relative, supporting `/robotics-portfolio/` hosting. Google Fonts is an optional external typography request with sans-serif fallbacks; the rest of the interface does not need third-party scripts.
+`tools/serve.mjs` serves local development traffic on loopback. `tools/build.mjs` copies an explicit file list into `dist/`, excluding development tools and documentation. Relative asset URLs support the `/robotics-portfolio/` Pages path. Google Fonts has local sans-serif fallbacks; no external JavaScript is required.
 
-## Layout sketch
+## Page layout
 
-The original design wireframe is preserved in the short PDF and exported as [layout-wireframe.png](layout-wireframe.png). Current desktop progression: header → two-column hero → focus strip → About with the actual profile photograph and education → three work cards → four skill categories → contact links and demonstration form → secondary Development Resources section → footer. Mobile stacks the same content; navigation stays visible. The focus strip is a visual continuation of the hero. The historical short report and final report are preserved unchanged.
+Header → hero → engineering focus strip → About, photograph, and education → three work cards → four skill categories → Contact → Development Resources → footer.
 
-## Content provenance
+Mobile layouts stack the same sections and retain visible navigation. The [original wireframe](layout-wireframe.png) and [short report](CMPS510_Portfolio_Short_Report.pdf) document the initial layout.
 
-Identity, education, skills and experience summaries come from the student's supplied brief. MaintainAI's public README was inspected on November 10, 2026: equipment tracking, maintenance history, semantic retrieval, stored-event fault analysis, and guided troubleshooting support the card description. The card interface and robot/vision drawings are explicitly conceptual illustrations. No employers, quantitative results, confidential details or invented repositories are shown.
+## Portfolio content
+
+The professional profile covers Gowtham Kanneganti's education, skills, and engineering experience. The MaintainAI description was checked against its repository README on November 10, 2026: equipment tracking, maintenance history, semantic retrieval, fault analysis, and guided troubleshooting. The server-disassembly and vision/inspection cards describe engineering experience. Robot, workcell, and interface graphics are conceptual illustrations.
 
 ## Deployment
 
-GitHub Actions runs unit, HTML/static, and built-output browser checks before uploading only `dist/` and deploying through GitHub's Pages actions. Pull requests run verification without production deployment. `tools/github.mjs` uses existing local Git Credential Manager credentials in memory to create/configure the explicitly requested repository; it never writes or logs tokens.
+GitHub Actions runs unit tests, static validation, build, and browser checks before publishing `dist/`. Pull requests run verification without deployment. The local `tools/github.mjs` helper uses Git Credential Manager for repository and Pages operations, keeping credentials in memory. See [deployment instructions](DEPLOYMENT.md).

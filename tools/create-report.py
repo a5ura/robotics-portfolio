@@ -1,4 +1,4 @@
-"""Generate the two-page academic report using ReportLab (development only)."""
+"""Source template for the November 10, 2026 short report (ReportLab)."""
 from pathlib import Path
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor, Color

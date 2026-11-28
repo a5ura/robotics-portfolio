@@ -1,4 +1,4 @@
-/** Practical email validation for this demonstration form, not an RFC mailbox parser. */
+/** Validate email addresses for the demonstration contact form. */
 export function isValidEmail(value) {
   return (
     typeof value === "string" &&
