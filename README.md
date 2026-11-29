@@ -6,7 +6,7 @@ I work in robotics deployment, industrial automation, systems integration, compu
 
 ## Final Project Demonstration
 
-[Watch or download the final demonstration video](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Project_Demonstration_Submission.mp4) — **2 minutes 56 seconds**.
+**[Watch Final Project Demonstration](https://a5ura.github.io/robotics-portfolio/demo/)** — **2 minutes 56 seconds**. Play directly in your browser with fullscreen controls and embedded English subtitles.
 
 The demonstration covers project requirements, website functionality, technical decisions, software engineering principles, testing, deployment, and academic deliverables.
 
@@ -67,11 +67,14 @@ The November 28 release passed **22 unit tests, 13 local browser checks, and 13 
 
 GitHub Actions tests the built site before deploying `main` to GitHub Pages. See the [test plan](docs/TEST_PLAN.md), [release record](docs/FINAL_RELEASE.md), and [Actions history](https://github.com/a5ura/robotics-portfolio/actions).
 
+The demonstration player is checked with `npm run test:demo`. Build first and serve `dist/` with `SITE_ROOT=dist`; the build fetches and verifies the final video from the existing GitHub Release. See [demonstration hosting](docs/DEPLOYMENT.md#demonstration-video-hosting).
+
 ## Project structure
 
 - `index.html`, `styles.css`, `script.js` — Content, layout, and browser interactions.
 - `utils.js` — Form validation and theme utilities.
 - `assets/` — Profile photograph and graphics.
+- `demo/` — Demonstration player and English captions; video media is added during build.
 - `tests/`, `tools/` — Tests, development server, validation, and build tools.
 - `.github/workflows/pages.yml` — CI and GitHub Pages deployment.
 - `docs/`, `coursework/` — Engineering documentation, verification records, and course deliverables.

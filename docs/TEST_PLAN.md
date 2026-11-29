@@ -10,6 +10,7 @@ Final release results were recorded on November 28, 2026. [Release notes](FINAL_
 | `npm run validate`     | JavaScript syntax, HTML, unique IDs, local assets, and fragment targets.                                                                                                          |
 | `npm run build`        | Copy the static site into `dist/`.                                                                                                                                                |
 | `npm run test:browser` | 13 Playwright checks for content, navigation, form feedback, theme persistence, axe scans, mobile overflow, keyboard access, reduced motion, blocked storage, and runtime errors. |
+| `npm run test:demo` | 11 checks for the exact final video hash, metadata, captions, desktop/mobile playback, pause/resume, volume, fullscreen, layout/accessibility, seeking, ending, and project links. |
 
 To test the built site on Windows with Chrome:
 
@@ -25,6 +26,8 @@ npm run test:browser
 ```
 
 `TEST_URL` selects the test origin. The November 28 local run used `http://127.0.0.1:4180/`; the public run used `https://a5ura.github.io/robotics-portfolio/`. CI installs Chromium and tests `dist/`. Browser results are written to `test-results/` and uploaded as CI artifacts.
+
+The demonstration suite requires the built site (`SITE_ROOT=dist`) because the MP4 is downloaded during build. Its results are recorded separately in `test-results/demo-summary.json`; desktop/mobile screenshots are included in the same CI artifact. Mobile checks use a 390 × 844 browser viewport; they do not replace physical-device testing.
 
 ## November 28 automated results
 

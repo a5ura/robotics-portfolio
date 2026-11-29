@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.970 --> 00:00:02.060
+Hello, everyone.
+
+00:00:02.590 --> 00:00:05.260
+For my final project in CMPS 510,
+
+00:00:05.590 --> 00:00:07.680
+Principles and Concepts of Software Engineering,
+
+00:00:08.270 --> 00:00:12.000
+I selected Project 7, the Personal Portfolio Page.
+
+00:00:14.580 --> 00:00:18.715
+The objective was to develop
+a functional portfolio website
+
+00:00:18.740 --> 00:00:21.615
+that satisfies the given project requirements,
+
+00:00:21.640 --> 00:00:24.635
+while also applying the
+software engineering concepts
+
+00:00:24.660 --> 00:00:26.270
+we learned throughout the semester.
+
+00:00:28.703 --> 00:00:32.398
+As you can see, the website
+includes an About section
+
+00:00:32.423 --> 00:00:33.938
+with a profile photograph
+
+00:00:33.963 --> 00:00:37.278
+and also three featured work sections
+
+00:00:37.303 --> 00:00:40.213
+and a dedicated technical skills section.
+
+00:00:41.517 --> 00:00:44.812
+Another mandatory requirement
+was a working contact form
+
+00:00:44.837 --> 00:00:46.227
+with confirmation feedback.
+
+00:00:46.957 --> 00:00:48.412
+I also included input validation
+
+00:00:48.437 --> 00:00:50.507
+to handle missing or incorrect information.
+
+00:00:51.417 --> 00:00:54.927
+The form demonstrates its functionality
+without actually sending messages.
+
+00:00:57.217 --> 00:00:58.947
+Beyond the mandatory requirements,
+
+00:00:59.277 --> 00:01:01.692
+I included dark mode with theme persistence
+
+00:01:01.717 --> 00:01:04.372
+and a responsive design that allows the website
+
+00:01:04.397 --> 00:01:07.007
+to work on both desktop and mobile devices.
+
+00:01:08.703 --> 00:01:11.113
+For the technical implementation,
+
+00:01:12.363 --> 00:01:16.193
+I chose HTML, CSS, and JavaScript.
+
+00:01:17.023 --> 00:01:19.218
+This was done to keep the website
+
+00:01:19.243 --> 00:01:21.753
+lightweight, simple, and easy to maintain.
+
+00:01:22.703 --> 00:01:25.693
+Since the project does not
+require a backend or database,
+
+00:01:26.323 --> 00:01:28.238
+I used a static website architecture
+
+00:01:28.263 --> 00:01:30.053
+with client-side functionality.
+
+00:01:30.963 --> 00:01:33.578
+I also used Git for version control
+
+00:01:33.603 --> 00:01:36.113
+and GitHub Pages for hosting.
+
+00:01:38.370 --> 00:01:41.000
+Rather than focusing only on implementation,
+
+00:01:41.790 --> 00:01:44.920
+I also applied concepts such
+as requirements engineering,
+
+00:01:45.290 --> 00:01:47.660
+user stories, and acceptance criteria,
+
+00:01:48.370 --> 00:01:51.340
+along with architectural design, modularity,
+
+00:01:51.950 --> 00:01:53.220
+and separation of concerns.
+
+00:01:53.830 --> 00:01:56.860
+These decisions are documented
+in the project repository.
+
+00:01:59.167 --> 00:02:01.542
+For quality assurance, the project includes
+
+00:02:01.567 --> 00:02:04.222
+22 unit tests and 13 automated browser checks
+
+00:02:04.247 --> 00:02:07.317
+along with the manual compatibility
+and accessibility testing.
+
+00:02:08.087 --> 00:02:10.062
+I also incorporated a CI/CD pipeline
+
+00:02:10.087 --> 00:02:11.242
+using GitHub Actions
+
+00:02:11.267 --> 00:02:13.897
+for automated testing, validation and deployment.
+
+00:02:16.283 --> 00:02:18.873
+The complete source code, technical documentation,
+
+00:02:19.223 --> 00:02:21.813
+screenshots, and testing
+evidence are available on GitHub.
+
+00:02:22.543 --> 00:02:24.538
+I have also included the final project report
+
+00:02:24.563 --> 00:02:28.013
+containing the five user stories and a layout diagram.
+
+00:02:28.943 --> 00:02:33.358
+Additionally, I prepared a separate reflection report
+explaining how the software engineering concepts
+
+00:02:33.383 --> 00:02:36.133
+covered throughout the semester
+were applied to this project.
+
+00:02:39.183 --> 00:02:42.778
+As of November 28th, all mandatory
+project requirements have been met
+
+00:02:42.803 --> 00:02:45.293
+and the website has been
+successfully tested and deployed.
+
+00:02:45.963 --> 00:02:47.918
+Overall, this project provided an opportunity
+
+00:02:47.943 --> 00:02:50.938
+to apply the theoretical
+concepts learned in this course
+
+00:02:50.963 --> 00:02:53.833
+to a practical software engineering project.

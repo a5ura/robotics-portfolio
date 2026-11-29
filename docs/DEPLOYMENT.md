@@ -8,6 +8,14 @@ Development runs locally on Windows. GitHub provides source control, CI/CD, and 
 
 Pushes to `main`, pull requests, and manual dispatch trigger **Test and deploy portfolio**. The workflow uses Ubuntu 24.04 and Node.js 24 to install dependencies, run unit/static/browser checks, and build `dist/`. Successful main-branch runs deploy through GitHub Pages; pull requests do not deploy.
 
+## Demonstration video hosting
+
+The [demonstration page](https://a5ura.github.io/robotics-portfolio/demo/) uses a responsive native HTML5 player without autoplay. English subtitles are embedded; an optional WebVTT caption track is included.
+
+The build copies `demo/` and downloads the final MP4 from release `v1.0.0-final` into `dist/demo/media/`. The expected URL, size, and SHA-256 are pinned in `tools/demo-media.json`; a failed download or mismatch stops the build. The MP4 is served directly by GitHub Pages without adding a binary copy to Git history. The existing release remains the downloadable archive.
+
+Run `npm run build` before previewing the demonstration page, then serve `dist/` with `SITE_ROOT=dist`. The build requires network access to the public release. `npm run test:demo` checks media loading, desktop/mobile playback, pause/resume, seeking, volume, fullscreen, captions, layout, and accessibility. CI runs it alongside the existing browser suite.
+
 ## Release procedure
 
 1. Check `git status` and update from `origin/main` with a fast-forward pull.

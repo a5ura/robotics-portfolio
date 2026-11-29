@@ -40,6 +40,8 @@ Manual testing by Gowtham Kanneganti covered a physical smartphone, Safari, Fire
 
 ## Final demonstration
 
+**[Watch the demonstration in your browser](https://a5ura.github.io/robotics-portfolio/demo/)** with native playback and fullscreen controls. The Pages build serves the verified final MP4; the release remains available for downloads.
+
 [CMPS 510 — Final Project Submission](https://github.com/a5ura/robotics-portfolio/releases/tag/v1.0.0-final) publishes the [submission video](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Project_Demonstration_Submission.mp4) and [SRT subtitles](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Subtitles.srt) as release attachments.
 
 - Duration: **2:56 (176 seconds)**; size: **22,518,036 bytes (22.52 MB)**.
