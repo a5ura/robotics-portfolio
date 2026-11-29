@@ -4,6 +4,14 @@ I work in robotics deployment, industrial automation, systems integration, compu
 
 **[View my portfolio](https://a5ura.github.io/robotics-portfolio/)** · [GitHub](https://github.com/a5ura) · [LinkedIn](https://www.linkedin.com/in/gowtham-c-kanneganti/) · [Email](mailto:gowthamkanneganti@outlook.com)
 
+## Final Project Demonstration
+
+[Watch or download the final demonstration video](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Project_Demonstration_Submission.mp4) — **2 minutes 56 seconds**.
+
+The demonstration covers project requirements, website functionality, technical decisions, software engineering principles, testing, deployment, and academic deliverables.
+
+[Final project report](docs/CMPS510_Portfolio_Final_Report_Updated.pdf) · [Course concepts reflection](docs/CMPS510_Course_Concepts_Reflection_Final.pdf) · [Live website](https://a5ura.github.io/robotics-portfolio/) · [Release and subtitles](https://github.com/a5ura/robotics-portfolio/releases/tag/v1.0.0-final)
+
 ![Desktop view of the portfolio](docs/screenshots/portfolio-desktop.png)
 
 [View the mobile layout](docs/screenshots/portfolio-mobile.png)

@@ -4,7 +4,7 @@
 
 **Student:** Gowtham Kanneganti, Bay Atlantic University
 
-**Status:** Website and documentation complete for final submission.
+**Status:** Website, documentation, academic reports, and demonstration video complete for final submission.
 
 [Live portfolio](https://a5ura.github.io/robotics-portfolio/) · [Repository](https://github.com/a5ura/robotics-portfolio) · [Test plan](TEST_PLAN.md) · [Verification record](verification/final-verification-2026-11-28.json)
 
@@ -38,10 +38,22 @@ Manual testing by Gowtham Kanneganti covered a physical smartphone, Safari, Fire
 - [Publication checks](verification/publication-2026-11-28.json) returned HTTP 200 for the site, repository, and screenshot URLs. The README displayed the desktop image at 1920 × 4240, and both downloadable images matched the reviewed captures.
 - [Actions history](https://github.com/a5ura/robotics-portfolio/actions) records subsequent runs.
 
+## Final demonstration
+
+[CMPS 510 — Final Project Submission](https://github.com/a5ura/robotics-portfolio/releases/tag/v1.0.0-final) publishes the [submission video](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Project_Demonstration_Submission.mp4) and [SRT subtitles](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Subtitles.srt) as release attachments.
+
+- Duration: **2:56 (176 seconds)**; size: **22,518,036 bytes (22.52 MB)**.
+- Format: **1920 × 1080, 30 FPS, H.264 video and AAC audio**.
+- All ten scenes are included, with replacement narration for Scenes 3, 5.5, and 6 and regenerated embedded subtitles.
+- Full decode and complete browser playback passed, with zero dropped or corrupted frames. All 53 subtitle cue frames were visually inspected.
+- Narration measures −16.04 LUFS integrated and −1.34 dBTP; no digital clipping was detected. Direct perceptual listening was unavailable.
+
+Video SHA-256: 5f23e1969887724295949292fdb30edd8c6ee7c19417877cb4e5f34f92a3c5e7.
+
 ## Academic reports
 
 - [Short report](CMPS510_Portfolio_Short_Report.pdf).
-- [Final project report](CMPS510_Portfolio_Final_Report.pdf).
+- [Final project report](CMPS510_Portfolio_Final_Report_Updated.pdf).
 - [Course concepts reflection](CMPS510_Course_Concepts_Reflection_Final.pdf).
 
 Report hashes and earlier results are available in the [verification records](verification/). The [checkpoint](CHECKPOINT_SUMMARY.md) and [status update](WEEK_10_11_STATUS_UPDATE.md) document the November 10 project state.
