@@ -5,6 +5,11 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
 const origin = new URL(process.env.TEST_URL || "http://127.0.0.1:4173/");
+const watchdog = setTimeout(() => {
+  console.error("Demonstration browser checks exceeded the two-minute limit.");
+  process.exit(1);
+}, 120000);
+watchdog.unref();
 const url = new URL("demo/", origin).href;
 const media = JSON.parse(
   await readFile(new URL("demo-media.json", import.meta.url), "utf8"),

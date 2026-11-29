@@ -16,6 +16,8 @@ The build copies `demo/` and downloads the final MP4 from release `v1.0.0-final`
 
 Run `npm run build` before previewing the demonstration page, then serve `dist/` with `SITE_ROOT=dist`. The build requires network access to the public release. `npm run test:demo` checks media loading, desktop/mobile playback, pause/resume, seeking, volume, fullscreen, captions, layout, and accessibility. CI runs it alongside the existing browser suite.
 
+CI uses the official Chrome channel for H.264/AAC playback checks, while the existing portfolio suite uses Chromium. Locally, select Chrome with `BROWSER_CHANNEL=chrome`.
+
 ## Release procedure
 
 1. Check `git status` and update from `origin/main` with a fast-forward pull.
