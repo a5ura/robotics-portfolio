@@ -1,0 +1,17 @@
+{
+  "sourcePDFs": {
+    "CMPS510_Portfolio_Final_Report_Updated.pdf": "758ac4f70d20c76ce1444c74f81339fb408470f1d8f781b4adb19036c898351f",
+    "CMPS510_Course_Concepts_Reflection_Final.pdf": "08ba1ebc4e15c761dfb4c1cef44983a81c811c60b941e6394c899d21ed87e4b8"
+  },
+  "finalReportPages": 2,
+  "reflectionPages": 4,
+  "finalReportOriginalSegmentsVerified": 28,
+  "reflectionOriginalSegmentsVerified": 44,
+  "reflectionWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+  "figure": {
+    "source": "CMPS510_Portfolio_Final_Report_Updated.pdf",
+    "page": 2,
+    "asset": "report-assets/final-portfolio-layout.png"
+  },
+  "comparison": "All report paragraphs, five user stories and acceptance criteria, diagram labels, sources and AI disclosure retained. Section order follows rendered PDF pages; running page numbers are omitted and the repeated reflection footer is shown once. Overview deliverable links are the requested online-only addition."
+}

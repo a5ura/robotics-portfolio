@@ -10,7 +10,7 @@ I work in robotics deployment, industrial automation, systems integration, compu
 
 The demonstration covers project requirements, website functionality, technical decisions, software engineering principles, testing, deployment, and academic deliverables.
 
-[Final project report](docs/CMPS510_Portfolio_Final_Report_Updated.pdf) · [Course concepts reflection](docs/CMPS510_Course_Concepts_Reflection_Final.pdf) · [Live website](https://a5ura.github.io/robotics-portfolio/) · [Release and subtitles](https://github.com/a5ura/robotics-portfolio/releases/tag/v1.0.0-final)
+[Final project report](docs/CMPS510_Portfolio_Final_Report.md) · [Course concepts reflection](docs/CMPS510_Course_Concepts_Reflection.md) · [Live website](https://a5ura.github.io/robotics-portfolio/) · [Release and subtitles](https://github.com/a5ura/robotics-portfolio/releases/tag/v1.0.0-final)
 
 ![Desktop view of the portfolio](docs/screenshots/portfolio-desktop.png)
 
@@ -83,8 +83,14 @@ The demonstration player is checked with `npm run test:demo`. Build first and se
 
 This is my **Personal Portfolio Page (Project 7)** for CMPS 510, _Principles and Concepts of Software Engineering_, at Bay Atlantic University.
 
-- [Final project report (PDF)](docs/CMPS510_Portfolio_Final_Report_Updated.pdf) — November 28, 2026 submission report.
-- [Application of CMPS 510 Course Concepts in My Final Project](docs/CMPS510_Course_Concepts_Reflection_Final.pdf).
+### Academic Deliverables
+
+- **Final Project Report** — [Read online](docs/CMPS510_Portfolio_Final_Report.md) | [View PDF](https://github.com/a5ura/robotics-portfolio/blob/main/docs/CMPS510_Portfolio_Final_Report_Updated.pdf) | [Download PDF](https://raw.githubusercontent.com/a5ura/robotics-portfolio/main/docs/CMPS510_Portfolio_Final_Report_Updated.pdf)
+- **Course Concepts Reflection** — [Read online](docs/CMPS510_Course_Concepts_Reflection.md) | [View PDF](https://github.com/a5ura/robotics-portfolio/blob/main/docs/CMPS510_Course_Concepts_Reflection_Final.pdf) | [Download PDF](https://raw.githubusercontent.com/a5ura/robotics-portfolio/main/docs/CMPS510_Course_Concepts_Reflection_Final.pdf)
+- **Final Project Demonstration** — [Watch online](https://a5ura.github.io/robotics-portfolio/demo/) | [Download video](https://github.com/a5ura/robotics-portfolio/releases/download/v1.0.0-final/CMPS510_Final_Project_Demonstration_Submission.mp4)
+
+### Supporting documentation
+
 - [Short project report (PDF)](docs/CMPS510_Portfolio_Short_Report.pdf) — Five user stories, acceptance criteria, and a layout diagram.
 - [Final release record](docs/FINAL_RELEASE.md).
 - [Requirements](docs/REQUIREMENTS.md) and [architecture](docs/ARCHITECTURE.md).
