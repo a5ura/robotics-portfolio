@@ -72,7 +72,7 @@ GitHub Actions tests the built site before deploying `main` to GitHub Pages. See
 
 This is my **Personal Portfolio Page (Project 7)** for CMPS 510, _Principles and Concepts of Software Engineering_, at Bay Atlantic University.
 
-- [Final project report (PDF)](docs/CMPS510_Portfolio_Final_Report.pdf) — November 28, 2026 submission report.
+- [Final project report (PDF)](docs/CMPS510_Portfolio_Final_Report_Updated.pdf) — November 28, 2026 submission report.
 - [Application of CMPS 510 Course Concepts in My Final Project](docs/CMPS510_Course_Concepts_Reflection_Final.pdf).
 - [Short project report (PDF)](docs/CMPS510_Portfolio_Short_Report.pdf) — Five user stories, acceptance criteria, and a layout diagram.
 - [Final release record](docs/FINAL_RELEASE.md).
